@@ -3,9 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <title>Document</title>
 </head>
 <body>
-    
+    <div class="container">
+        <aside>
+            <img class="sidebar-icon" src="assets/logo.png" alt="Início">
+            <h3>LocalAI</h3>
+        </aside>
+        <main>
+            <section id="response" aria-live="polite" aria-label="LLM response"></section>
+            <form id="sentence">
+                <input type="text" id="prompt" required>
+                <button type="submit">↑</button>
+            </form>
+        </main>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>
