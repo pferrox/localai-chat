@@ -1,0 +1,79 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+}
+
+.container {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.login-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: min(100%, 360px);
+    padding: 32px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 10%);
+    background: white;
+}
+
+.login-card button {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+.login-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.google-button {
+    color: #333;
+    background: #fff;
+    border: 1px solid #ccc;
+}
+
+.google-icon {
+    color: #4285f4;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.github-button {
+    color: #fff;
+    background: #24292f;
+    border: 1px solid #24292f;
+}
+
+.github-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.login-card button.github-button {
+    color: #fff;
+    background: #24292f;
+    border-color: #24292f;
+}
+
+.login-icon {
+    width: 20px;
+    height: 20px;
+}
